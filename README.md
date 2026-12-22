@@ -92,7 +92,7 @@ class SubhadipKhawas:
   <img height="170" src="https://github-readme-stats.shion.dev/api?username=dipk6545&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
   <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=dipk6545&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
   <br/><br/>
-  <img src="https://streak-stats.demolab.com/?user=dipk6545&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=dipk6545&theme=tokyonight&hide_border=true&starting_year=2022" alt="GitHub Streak" />
 </div>
 
 ---
