@@ -18,14 +18,24 @@
 
 ## 💫 About Me
 
-I'm a **Data & AI Professional** based in **Bengaluru, India** with **3+ years of enterprise experience** at **PwC Acceleration Center** (*Intern → Associate I → Associate II*), currently pursuing a **Post Graduate Program in Data Science (GenAI & ML)** at **Praxis Tech School**.
+```python
+class SubhadipKhawas:
+    role = ["Data Scientist", "AI Engineer", "ML Engineer"]
+    location = "Bengaluru, India"
+    experience = "3.5+ yrs @ PwC (Intern -> Associate I -> Associate II)"
+    education = "PGP in Data Science (GenAI & ML) @ Praxis Tech School"
 
-I specialize in turning raw data and LLMs into **scalable, measurable, production-grade AI systems**—from hybrid retrieval pipelines and fine-tuned NLP models to low-latency MLOps gateways.
+    focus = [
+        "Production RAG & Hybrid Search (BM25 + Dense + RRF)",
+        "LLM Evaluation (RAGAS, DeepEval, LLM-as-a-Judge)",
+        "Low-Latency MLOps & Inference Gateways",
+    ]
+    exploring = ["LangGraph", "Agentic AI Workflows", "Scalable LLM Inference"]
+    open_to = "Open-source AI/ML, GenAI & applied Data Science collaborations"
 
-- 🔭 **Currently building:** End-to-end RAG pipelines, Hybrid Search systems, and MLOps-powered ML platforms
-- 🌱 **Currently exploring:** LangGraph, Agentic AI workflows, and scalable LLM inference
-- 👯 **Open to collaborating on:** Open-source AI/ML, GenAI, LLM evaluation, and applied data science
-- 💬 **Ask me about:** `RAG`, `Hybrid Search (BM25 + Dense + RRF)`, `NLP/BERT`, `FastAPI`, `MLflow`, `Python` & `SQL`
+    def say_hi(self):
+        return "Turning raw data & LLMs into measurable, production-grade AI systems."
+```
 
 ---
 
